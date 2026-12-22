@@ -18,6 +18,7 @@ services:
       PGSTORE_DSN: ${PGSTORE_DSN:-postgresql://cliproxy:cliproxy@postgres:5432/cliproxy}
       PGSTORE_SCHEMA: ${PGSTORE_SCHEMA:-public}
       PGSTORE_LOCAL_PATH: ${PGSTORE_LOCAL_PATH:-/var/lib/cliproxy}
+      TZ: ${TZ:-Asia/Shanghai}
     ports:
       - "${CLI_PROXY_PORT:-8317}:8317"
       - "8085:8085"
